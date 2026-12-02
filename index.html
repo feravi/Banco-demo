@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-<title>Simulador bancario · DEMO</title>
+<title>Proyecto de uso académico</title>
 <style>
   *{box-sizing:border-box;margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
   body{background:#e6eef6;display:flex;justify-content:center}
@@ -82,7 +82,7 @@
   @keyframes enter{from{opacity:.4;transform:translateX(12px)}to{opacity:1;transform:translateX(0)}}
   @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
-.academic{position:fixed;bottom:0;left:50%;transform:translateX(-50%);z-index:20;background:#f2f6fa;color:#536b82;padding:2px 10px;white-space:nowrap;letter-spacing:0;font-size:10px}
+.academic{position:fixed;bottom:0;left:50%;transform:translateX(-50%);z-index:20;background:#f2f6fa;color:#707070;padding:2px 10px;white-space:nowrap;letter-spacing:0;font-size:10px}
 nav .menu-link{color:inherit;text-decoration:none;display:block}
 .settings{position:fixed;inset:0;max-width:430px;margin:auto;background:#f2f6fa;z-index:15;display:none;padding:24px 18px;overflow:auto;color:#0f4c8a}
 .settings:target{display:block}.settings h2{margin:22px 0}.settings a.option{display:block;background:white;border-radius:14px;padding:18px;margin:10px 0;text-decoration:none;color:#0f4c8a;font-weight:600}.settings p{line-height:1.6;background:white;padding:18px;border-radius:14px}.settings .back{display:grid}.settings .demo{position:absolute;bottom:0}
@@ -91,9 +91,9 @@ nav .menu-link{color:inherit;text-decoration:none;display:block}
 <body>
 <div class="phone">
 <div class="top">
-  <div class="demo academic">Uso académico · Demo</div>
+  <div class="demo academic">Uso académico · Saldos ficticios</div>
   <header>
-    <div class="hi"><div class="avatar">FA</div><div><h1>Hola, Usuario</h1></div></div>
+    <div class="hi"><div class="avatar">FA</div><div><h1>Hola, Fernando</h1></div></div>
     <div class="icons"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg> <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4H4v16h6M10 12h11m-4-4 4 4-4 4"/></svg></div>
   </header>
   <div class="tabs"><button class="on">Favoritas</button><button>Todas</button><button>Tarjetas</button></div>
@@ -104,15 +104,15 @@ nav .menu-link{color:inherit;text-decoration:none;display:block}
     <div class="act"><span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 7h10M7 11h10v6H7z"/></svg></span>Retira</div>
   </div>
   </div>
-  <div class="list" id="list"><a class="card" href="#c0"><h2>CUENTA MONETARIA LM-2847150396</h2><div class="owner">USUARIO DEMO</div>
+  <div class="list" id="list"><a class="card" href="#c0"><h2>CUENTA MONETARIA DM-2847150396</h2><div class="owner">FERNANDO</div>
 <div class="bal"><div class="amt">Q 678.19</div><small>Saldo disponible</small></div>
-<div class="links"><span>Transferir</span><span>Pagar</span><b>•••</b></div></a><a class="card" href="#c1"><h2>CUENTA MONETARIA LM-5093617284</h2><div class="owner">EMPRESA EJEMPLO S.A.</div>
+<div class="links"><span>Transferir</span><span>Pagar</span><b>•••</b></div></a><a class="card" href="#c1"><h2>CUENTA MONETARIA DM-5093617284</h2><div class="owner">INMOBILIARIAS AG, S.A.</div>
 <div class="bal"><div class="amt">Q 0.00</div><small>Saldo disponible</small></div>
-<div class="links"><span>Transferir</span><span>Pagar</span><b>•••</b></div></a><a class="card" href="#c2"><h2>CUENTA DE AHORRO LM-7261835</h2><div class="owner">USUARIO DEMO</div>
+<div class="links"><span>Transferir</span><span>Pagar</span><b>•••</b></div></a><a class="card" href="#c2"><h2>CUENTA DE AHORRO MO-7261835</h2><div class="owner">FERNANDO</div>
 <div class="bal"><div class="amt">Q 130,000.00</div><small>Saldo disponible</small></div>
-<div class="links"><span>Transferir</span><span>Pagar</span><b>•••</b></div></a><a class="card" href="#c3"><h2>CUENTA DE AHORRO LM-3948172</h2><div class="owner">USUARIO DEMO</div>
+<div class="links"><span>Transferir</span><span>Pagar</span><b>•••</b></div></a><a class="card" href="#c3"><h2>CUENTA DE AHORRO MO-3948172</h2><div class="owner">FERNANDO</div>
 <div class="bal"><div class="amt">Q 154.18</div><small>Saldo disponible</small></div>
-<div class="links"><span>Transferir</span><span>Pagar</span><b>•••</b></div></a><a class="card" href="#c4"><h2>CUENTA DE AHORRO LM-8150463</h2><div class="owner">USUARIO DEMO</div>
+<div class="links"><span>Transferir</span><span>Pagar</span><b>•••</b></div></a><a class="card" href="#c4"><h2>CUENTA DE AHORRO MO-8150463</h2><div class="owner">FERNANDO</div>
 <div class="bal"><div class="amt">Q 1,250.00</div><small>Saldo disponible</small></div>
 <div class="links"><span>Transferir</span><span>Pagar</span><b>•••</b></div></a></div>
   <nav>
@@ -120,9 +120,9 @@ nav .menu-link{color:inherit;text-decoration:none;display:block}
     <div><span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14v18l-4-3-3 3-3-3-4 3zM8 8h8m-8 4h8"/></svg></span>Pagos</div><div><span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18M7 16v-5m5 5V6m5 10V9"/></svg></span>Finanzas</div><div><a class="menu-link" href="#menu"><span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></span>Menú</a></div>
   </nav>
   <div class="detail" id="c0">
-<div class="demo academic">Uso académico · Demo</div>
+<div class="demo academic">Uso académico · Saldos ficticios</div>
 <div class="dhead"><a class="back" href="#">‹</a><h1>Detalle de cuenta</h1><div class="icons"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg> <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4H4v16h6M10 12h11m-4-4 4 4-4 4"/></svg></div></div>
-<div class="dsub">CUENTA MONETARIA LM-2847150396</div>
+<div class="dsub">CUENTA MONETARIA DM-2847150396</div>
 <div class="dbody">
 <div class="lbl">Saldo disponible</div>
 <div class="big"><div><div class="cur">Q</div><div class="num">678.19</div></div><span class="hist">Ver historial ›</span></div>
@@ -133,9 +133,9 @@ nav .menu-link{color:inherit;text-decoration:none;display:block}
 </div>
 <div class="btns"><button>Transferir</button><button>Pagar</button></div>
 </div><div class="detail" id="c1">
-<div class="demo academic">Uso académico · Demo</div>
+<div class="demo academic">Uso académico · Saldos ficticios</div>
 <div class="dhead"><a class="back" href="#">‹</a><h1>Detalle de cuenta</h1><div class="icons"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg> <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4H4v16h6M10 12h11m-4-4 4 4-4 4"/></svg></div></div>
-<div class="dsub">CUENTA MONETARIA LM-5093617284</div>
+<div class="dsub">CUENTA MONETARIA DM-5093617284</div>
 <div class="dbody">
 <div class="lbl">Saldo disponible</div>
 <div class="big"><div><div class="cur">Q</div><div class="num">0.00</div></div><span class="hist">Ver historial ›</span></div>
@@ -146,9 +146,9 @@ nav .menu-link{color:inherit;text-decoration:none;display:block}
 </div>
 <div class="btns"><button>Transferir</button><button>Pagar</button></div>
 </div><div class="detail" id="c2">
-<div class="demo academic">Uso académico · Demo</div>
+<div class="demo academic">Uso académico · Saldos ficticios</div>
 <div class="dhead"><a class="back" href="#">‹</a><h1>Detalle de cuenta</h1><div class="icons"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg> <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4H4v16h6M10 12h11m-4-4 4 4-4 4"/></svg></div></div>
-<div class="dsub">CUENTA DE AHORRO LM-7261835</div>
+<div class="dsub">CUENTA DE AHORRO MO-7261835</div>
 <div class="dbody">
 <div class="lbl">Saldo disponible</div>
 <div class="big"><div><div class="cur">Q</div><div class="num">130,000.00</div></div><span class="hist">Ver historial ›</span></div>
@@ -159,9 +159,9 @@ nav .menu-link{color:inherit;text-decoration:none;display:block}
 </div>
 <div class="btns"><button>Transferir</button><button>Pagar</button></div>
 </div><div class="detail" id="c3">
-<div class="demo academic">Uso académico · Demo</div>
+<div class="demo academic">Uso académico · Saldos ficticios</div>
 <div class="dhead"><a class="back" href="#">‹</a><h1>Detalle de cuenta</h1><div class="icons"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg> <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4H4v16h6M10 12h11m-4-4 4 4-4 4"/></svg></div></div>
-<div class="dsub">CUENTA DE AHORRO LM-3948172</div>
+<div class="dsub">CUENTA DE AHORRO MO-3948172</div>
 <div class="dbody">
 <div class="lbl">Saldo disponible</div>
 <div class="big"><div><div class="cur">Q</div><div class="num">154.18</div></div><span class="hist">Ver historial ›</span></div>
@@ -172,9 +172,9 @@ nav .menu-link{color:inherit;text-decoration:none;display:block}
 </div>
 <div class="btns"><button>Transferir</button><button>Pagar</button></div>
 </div><div class="detail" id="c4">
-<div class="demo academic">Uso académico · Demo</div>
+<div class="demo academic">Uso académico · Saldos ficticios</div>
 <div class="dhead"><a class="back" href="#">‹</a><h1>Detalle de cuenta</h1><div class="icons"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg> <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4H4v16h6M10 12h11m-4-4 4 4-4 4"/></svg></div></div>
-<div class="dsub">CUENTA DE AHORRO LM-8150463</div>
+<div class="dsub">CUENTA DE AHORRO MO-8150463</div>
 <div class="dbody">
 <div class="lbl">Saldo disponible</div>
 <div class="big"><div><div class="cur">Q</div><div class="num">1,250.00</div></div><span class="hist">Ver historial ›</span></div>
@@ -186,6 +186,6 @@ nav .menu-link{color:inherit;text-decoration:none;display:block}
 <div class="btns"><button>Transferir</button><button>Pagar</button></div>
 </div>
 </div>
-<section class="settings" id="menu"><a class="back" href="#" aria-label="Volver">‹</a><h2>Menú</h2><a class="option" href="#usuario">Usuario ›</a><a class="option" href="#contrasena">Contraseña ›</a><a class="option" href="#legal">Legal ›</a><div class="demo academic">Uso académico · Demo</div></section><section class="settings" id="usuario"><a class="back" href="#menu" aria-label="Volver">‹</a><h2>Usuario</h2><p>Perfil de prueba<br>Iniciales: FA<br>Usuario de demostración</p><div class="demo academic">Uso académico · Demo</div></section><section class="settings" id="contrasena"><a class="back" href="#menu" aria-label="Volver">‹</a><h2>Contraseña</h2><p>Configuración de contraseña de prueba. Esta demostración no solicita ni almacena credenciales reales.</p><div class="demo academic">Uso académico · Demo</div></section><section class="settings" id="legal"><a class="back" href="#menu" aria-label="Volver">‹</a><h2>Legal</h2><p>Proyecto académico de demostración. Todas las cuentas, los saldos y las operaciones son ficticios. No representa a ninguna institución bancaria ni permite realizar operaciones financieras reales.</p><div class="demo academic">Uso académico · Demo</div></section>
+<section class="settings" id="menu"><a class="back" href="#" aria-label="Volver">‹</a><h2>Menú</h2><a class="option" href="#usuario">Usuario ›</a><a class="option" href="#contrasena">Contraseña ›</a><a class="option" href="#legal">Legal ›</a><div class="demo academic">Uso académico · Saldos ficticios</div></section><section class="settings" id="usuario"><a class="back" href="#menu" aria-label="Volver">‹</a><h2>Usuario</h2><p>Perfil de prueba<br>Iniciales: FA<br>Fernando — usuario de demostración</p><div class="demo academic">Uso académico · Saldos ficticios</div></section><section class="settings" id="contrasena"><a class="back" href="#menu" aria-label="Volver">‹</a><h2>Contraseña</h2><p>Configuración de contraseña de prueba. Esta demostración no solicita ni almacena credenciales reales.</p><div class="demo academic">Uso académico · Saldos ficticios</div></section><section class="settings" id="legal"><a class="back" href="#menu" aria-label="Volver">‹</a><h2>Legal</h2><p>Proyecto académico de demostración. Todas las cuentas, los saldos y las operaciones son ficticios. No representa a ninguna institución bancaria ni permite realizar operaciones financieras reales.</p><div class="demo academic">Uso académico · Saldos ficticios</div></section>
 </body>
 </html>
